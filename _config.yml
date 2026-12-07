@@ -8,7 +8,7 @@ remote_theme: dieghernan/chulapa
 # Overall options for your site, would affect your site SEO
 # Default values are explained
 locale                  : "en-AU"
-title                   : "Small Planet Copyediting"    #default["repository_name"]
+title                   : "Small Planet Editing"    #default["repository_name"]
 title_separator         :     #default [" | "]
 subtitle                :     #default [your-repository-tagline]  
 description             : "A global editing service for all written work, from articles and blogs to memoirs and novels" #default [your-repository-tagline]
@@ -22,7 +22,7 @@ timezone                :     "Australia/Brisbane" #see https://en.wikipedia.org
 og_image                :     #default[author.avatar (see below)] or [github-avatar]
 twitter_site            :     #Avoid @
 author:
-  name                  :  Small Planet Copyediting   # Name Surname Company
+  name                  :  Small Planet Editing   # Name Surname Company
   avatar                :     # Try a square file. Info: Your github avatar on https://github.com/[USERNAME].png
   location              :  "Gold Coast, Australia"   # New York, USA
 #  links:                
